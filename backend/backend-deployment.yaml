@@ -41,7 +41,7 @@ spec:
               name: app-secrets
               key: jwt-secret
         - name: MONGO_HOST
-          value: "mongo-service.backend.svc.cluster.local"
+          value: "mongo-service.database.svc.cluster.local"
         - name: MONGO_PORT
           value: "27017"
         - name: CORS_ORIGIN
