@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: harshajain/backend:latest
+        image: ashwini161/node-backend:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 3000
